@@ -146,4 +146,5 @@ edi-tool の各ツール・ハブ（edi-tool.github.io）で共通にする見�
 - 文字200%: ブラウザ拡大 200% と 320px 幅で `document.documentElement.scrollWidth <= innerWidth`。
 - 色以外の手がかり: DevTools → Rendering → Emulate vision deficiencies → Achromatopsia で状態が判別できること。
 - キーボード: Tab で全操作に届き、フォーカス枠が常に見えること。
+- **主操作領域へのスキップリンク**: ページ先頭の Tab で表示し、Enter でフォーカス可能な `<main tabindex="-1">` に移動する。次の Tab で主操作に進めることを確認する。送信時に入力エラーを出す画面では、該当の入力欄にエラー文を関連付け、フォーカスを戻す。
 - 動作: DevTools → Rendering → Emulate CSS media feature `prefers-reduced-motion: reduce` で、動きが止まり操作は変わらないこと。
