@@ -19,6 +19,9 @@
     * 斜めから撮った黒板・ホワイトボードの写真を、正面から見た長方形に補正します。
 * **[図形作成さん: zukei-drafter](https://edi-tool.github.io/zukei-drafter/)**
     * 数値入力から2D・3D図形を生成し、高解像度PNGやSVGとして保存します。教材・プリントの図版づくりに。
+* **[学習指導要領アーカイブ: curriculum-archive](https://edi-tool.github.io/curriculum-archive/)**
+    * 学習指導要領の用語の変遷を追うことが出来ます。
+
 
 ### 📖 出版・編集実務
 * **[表記統一さん: hyoki-checker](https://edi-tool.github.io/hyoki-checker/)**
